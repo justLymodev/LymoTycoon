@@ -1,0 +1,4 @@
+# Для запуска и сборки под ПК
+pygame-ce>=2.5      # можно и обычный pygame>=2.5
+pillow>=10          # только для tools/make_icons.py
+pyinstaller>=6.0    # только для сборки .exe / бинарника
